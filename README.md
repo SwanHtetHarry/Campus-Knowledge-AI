@@ -155,7 +155,7 @@ src/
 evaluation/             Questions, scripts and results
 notebooks/              Exploration and step-by-step walkthrough
 tests/                  Unit and interface tests
-docs/                   Interview notes and portfolio text
+docs/screenshots/       Images used in this README
 ```
 
 ## Future improvements
