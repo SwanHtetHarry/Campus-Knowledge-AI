@@ -1,0 +1,4 @@
+model,split,answerable,unanswerable,correct,wrongly_refused,correctly_refused,cites_right_page,numbers_grounded,median_first_token_s,median_total_s
+"qwen2.5:3b (local, Ollama)",dev,18,6,1.0,0.0,1.0,0.944,1.0,0.43,0.81
+"qwen2.5:3b (local, Ollama)",test,18,6,1.0,0.0,0.833,1.0,1.0,0.55,0.835
+"qwen2.5:3b (local, Ollama)",holdout,12,4,0.667,0.25,1.0,0.889,1.0,0.72,0.905

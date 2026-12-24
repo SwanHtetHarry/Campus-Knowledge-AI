@@ -1,0 +1,73 @@
+split,chunking,chunks,mode,k,hit_rate,recall,precision,mrr
+dev,"60 words, overlap 15",373,dense,1,0.833,0.75,0.833,0.833
+dev,"60 words, overlap 15",373,dense,3,0.944,0.944,0.667,0.889
+dev,"60 words, overlap 15",373,dense,5,0.944,0.944,0.589,0.889
+dev,"60 words, overlap 15",373,dense,8,1.0,0.972,0.451,0.896
+dev,"60 words, overlap 15",373,bm25,1,0.778,0.694,0.778,0.778
+dev,"60 words, overlap 15",373,bm25,3,0.944,0.944,0.556,0.852
+dev,"60 words, overlap 15",373,bm25,5,0.944,0.944,0.433,0.852
+dev,"60 words, overlap 15",373,bm25,8,1.0,1.0,0.361,0.861
+dev,"60 words, overlap 15",373,hybrid,1,0.944,0.861,0.944,0.944
+dev,"60 words, overlap 15",373,hybrid,3,1.0,0.972,0.611,0.963
+dev,"60 words, overlap 15",373,hybrid,5,1.0,0.972,0.522,0.963
+dev,"60 words, overlap 15",373,hybrid,8,1.0,1.0,0.424,0.963
+dev,"120 words, overlap 30",210,dense,1,0.833,0.75,0.833,0.833
+dev,"120 words, overlap 30",210,dense,3,0.889,0.861,0.574,0.861
+dev,"120 words, overlap 30",210,dense,5,0.944,0.944,0.433,0.875
+dev,"120 words, overlap 30",210,dense,8,1.0,0.972,0.319,0.882
+dev,"120 words, overlap 30",210,bm25,1,0.833,0.722,0.833,0.833
+dev,"120 words, overlap 30",210,bm25,3,0.944,0.917,0.537,0.88
+dev,"120 words, overlap 30",210,bm25,5,0.944,0.944,0.378,0.88
+dev,"120 words, overlap 30",210,bm25,8,1.0,1.0,0.292,0.888
+dev,"120 words, overlap 30",210,hybrid,1,0.889,0.806,0.889,0.889
+dev,"120 words, overlap 30",210,hybrid,3,0.944,0.917,0.574,0.907
+dev,"120 words, overlap 30",210,hybrid,5,1.0,1.0,0.411,0.921
+dev,"120 words, overlap 30",210,hybrid,8,1.0,1.0,0.326,0.921
+dev,"120 words, no overlap",178,dense,1,0.833,0.75,0.833,0.833
+dev,"120 words, no overlap",178,dense,3,0.889,0.889,0.556,0.861
+dev,"120 words, no overlap",178,dense,5,0.944,0.944,0.389,0.875
+dev,"120 words, no overlap",178,dense,8,1.0,0.972,0.306,0.883
+dev,"120 words, no overlap",178,bm25,1,0.833,0.722,0.833,0.833
+dev,"120 words, no overlap",178,bm25,3,0.944,0.917,0.481,0.88
+dev,"120 words, no overlap",178,bm25,5,0.944,0.917,0.322,0.88
+dev,"120 words, no overlap",178,bm25,8,1.0,1.0,0.257,0.889
+dev,"120 words, no overlap",178,hybrid,1,0.944,0.861,0.944,0.944
+dev,"120 words, no overlap",178,hybrid,3,1.0,0.972,0.519,0.963
+dev,"120 words, no overlap",178,hybrid,5,1.0,0.972,0.356,0.963
+dev,"120 words, no overlap",178,hybrid,8,1.0,1.0,0.299,0.963
+dev,"120 words, overlap 30, no sections",194,dense,1,0.833,0.75,0.833,0.833
+dev,"120 words, overlap 30, no sections",194,dense,3,0.889,0.861,0.611,0.852
+dev,"120 words, overlap 30, no sections",194,dense,5,1.0,0.972,0.456,0.88
+dev,"120 words, overlap 30, no sections",194,dense,8,1.0,1.0,0.34,0.88
+dev,"120 words, overlap 30, no sections",194,bm25,1,0.833,0.75,0.833,0.833
+dev,"120 words, overlap 30, no sections",194,bm25,3,0.944,0.917,0.519,0.889
+dev,"120 words, overlap 30, no sections",194,bm25,5,0.944,0.944,0.389,0.889
+dev,"120 words, overlap 30, no sections",194,bm25,8,1.0,1.0,0.299,0.897
+dev,"120 words, overlap 30, no sections",194,hybrid,1,0.833,0.75,0.833,0.833
+dev,"120 words, overlap 30, no sections",194,hybrid,3,1.0,1.0,0.63,0.907
+dev,"120 words, overlap 30, no sections",194,hybrid,5,1.0,1.0,0.456,0.907
+dev,"120 words, overlap 30, no sections",194,hybrid,8,1.0,1.0,0.319,0.907
+dev,"180 words, overlap 40",149,dense,1,0.833,0.75,0.833,0.833
+dev,"180 words, overlap 40",149,dense,3,0.889,0.889,0.5,0.852
+dev,"180 words, overlap 40",149,dense,5,0.944,0.944,0.367,0.866
+dev,"180 words, overlap 40",149,dense,8,1.0,0.972,0.285,0.875
+dev,"180 words, overlap 40",149,bm25,1,0.833,0.722,0.833,0.833
+dev,"180 words, overlap 40",149,bm25,3,0.944,0.917,0.481,0.88
+dev,"180 words, overlap 40",149,bm25,5,0.944,0.944,0.344,0.88
+dev,"180 words, overlap 40",149,bm25,8,1.0,1.0,0.229,0.887
+dev,"180 words, overlap 40",149,hybrid,1,0.889,0.806,0.889,0.889
+dev,"180 words, overlap 40",149,hybrid,3,0.944,0.917,0.5,0.907
+dev,"180 words, overlap 40",149,hybrid,5,1.0,1.0,0.367,0.921
+dev,"180 words, overlap 40",149,hybrid,8,1.0,1.0,0.264,0.921
+test,"120 words, overlap 30",210,dense,1,0.778,0.648,0.778,0.778
+test,"120 words, overlap 30",210,dense,3,0.944,0.843,0.519,0.843
+test,"120 words, overlap 30",210,dense,5,0.944,0.87,0.4,0.843
+test,"120 words, overlap 30",210,dense,8,1.0,0.926,0.285,0.85
+test,"120 words, overlap 30",210,bm25,1,0.889,0.759,0.889,0.889
+test,"120 words, overlap 30",210,bm25,3,1.0,0.926,0.481,0.926
+test,"120 words, overlap 30",210,bm25,5,1.0,0.926,0.322,0.926
+test,"120 words, overlap 30",210,bm25,8,1.0,0.926,0.229,0.926
+test,"120 words, overlap 30",210,hybrid,1,0.889,0.759,0.889,0.889
+test,"120 words, overlap 30",210,hybrid,3,1.0,0.926,0.537,0.944
+test,"120 words, overlap 30",210,hybrid,5,1.0,0.926,0.389,0.944
+test,"120 words, overlap 30",210,hybrid,8,1.0,0.926,0.292,0.944

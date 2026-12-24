@@ -1,0 +1,1123 @@
+[
+ {
+  "split": "dev",
+  "question": "What scholarships are available for current undergraduate students?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    42
+   ]
+  ],
+  "evidence": "‘Academic Excellence’ and ‘Special Talent’",
+  "facts": [
+   [
+    "academic excellence"
+   ],
+   [
+    "special talent"
+   ]
+  ],
+  "id": "q01"
+ },
+ {
+  "split": "dev",
+  "question": "What IELTS score do I need to get in?",
+  "answerable": true,
+  "relevant": [
+   [
+    "admissions.pdf",
+    2
+   ]
+  ],
+  "evidence": "IELTS 5.5",
+  "facts": [
+   [
+    "5.5"
+   ]
+  ],
+  "id": "q02"
+ },
+ {
+  "split": "dev",
+  "question": "How do I contact IT support?",
+  "answerable": true,
+  "relevant": [
+   [
+    "contact_information.pdf",
+    2
+   ]
+  ],
+  "evidence": "support@stamford.edu",
+  "facts": [
+   [
+    "support@stamford.edu",
+    "2345"
+   ]
+  ],
+  "id": "q03"
+ },
+ {
+  "split": "dev",
+  "question": "How much does it cost to replace a lost student ID card?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    10
+   ]
+  ],
+  "evidence": "300 THB per card",
+  "facts": [
+   [
+    "300"
+   ]
+  ],
+  "id": "q04"
+ },
+ {
+  "split": "dev",
+  "question": "When do the midterm exams start in term 2/2026?",
+  "answerable": true,
+  "relevant": [
+   [
+    "academic_calendar.pdf",
+    1
+   ],
+   [
+    "academic_calendar.pdf",
+    2
+   ]
+  ],
+  "evidence": "Mid-terms: Monday December 21",
+  "facts": [
+   [
+    "december 21",
+    "21 december",
+    "dec 21"
+   ]
+  ],
+  "id": "q05"
+ },
+ {
+  "split": "dev",
+  "question": "How much of my classes do I have to attend to be allowed to sit the final?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    25
+   ]
+  ],
+  "evidence": "at least 75% of lectures",
+  "facts": [
+   [
+    "75"
+   ]
+  ],
+  "id": "q06"
+ },
+ {
+  "split": "dev",
+  "question": "Is the shuttle van from Huamak station free?",
+  "answerable": true,
+  "relevant": [
+   [
+    "campus_life.pdf",
+    2
+   ]
+  ],
+  "evidence": "Fare: Free of charge",
+  "facts": [
+   [
+    "free"
+   ]
+  ],
+  "id": "q07"
+ },
+ {
+  "split": "dev",
+  "question": "What happens if I am caught cheating in a final exam?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    29
+   ],
+   [
+    "student_handbook_2024.pdf",
+    28
+   ]
+  ],
+  "evidence": "will receive an “F”",
+  "facts": [
+   [
+    "“f”",
+    "\"f\"",
+    " f ",
+    "'f'",
+    "fail"
+   ]
+  ],
+  "id": "q08"
+ },
+ {
+  "split": "dev",
+  "question": "Can I bring my dog to campus?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    17
+   ]
+  ],
+  "evidence": "No pets are allowed inside Campus buildings",
+  "facts": [
+   [
+    "not allowed",
+    "no pets",
+    "cannot",
+    "can't",
+    "must not",
+    "not permitted",
+    "prohibited"
+   ]
+  ],
+  "id": "q09"
+ },
+ {
+  "split": "dev",
+  "question": "What GPA puts a student on academic probation?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    33
+   ],
+   [
+    "student_handbook_2024.pdf",
+    24
+   ]
+  ],
+  "evidence": "1.74 and below",
+  "facts": [
+   [
+    "1.74",
+    "1.75"
+   ]
+  ],
+  "id": "q10"
+ },
+ {
+  "split": "dev",
+  "question": "Which company does the IT program partner with for internships?",
+  "answerable": true,
+  "relevant": [
+   [
+    "information_technology.pdf",
+    1
+   ]
+  ],
+  "evidence": "collaborated with G-ABLE",
+  "facts": [
+   [
+    "g-able"
+   ]
+  ],
+  "id": "q11"
+ },
+ {
+  "split": "dev",
+  "question": "What is the email address of the registrar?",
+  "answerable": true,
+  "relevant": [
+   [
+    "contact_information.pdf",
+    3
+   ],
+   [
+    "student_handbook_2024.pdf",
+    23
+   ]
+  ],
+  "evidence": "registrar.bkk@stamford.edu",
+  "facts": [
+   [
+    "registrar.bkk@stamford.edu"
+   ]
+  ],
+  "id": "q12"
+ },
+ {
+  "split": "dev",
+  "question": "How many consecutive terms can I take off?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    34
+   ]
+  ],
+  "evidence": "two consecutive terms can be dropped",
+  "facts": [
+   [
+    "two",
+    "2"
+   ]
+  ],
+  "id": "q13"
+ },
+ {
+  "split": "dev",
+  "question": "What are the requirements for joining an exchange program?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    38
+   ]
+  ],
+  "evidence": "completed 64 academic credits",
+  "facts": [
+   [
+    "64"
+   ],
+   [
+    "3.0"
+   ]
+  ],
+  "id": "q14"
+ },
+ {
+  "split": "dev",
+  "question": "How early must I arrive before an examination?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    28
+   ]
+  ],
+  "evidence": "no less than five (5) minutes",
+  "facts": [
+   [
+    "five",
+    "5"
+   ]
+  ],
+  "id": "q15"
+ },
+ {
+  "split": "dev",
+  "question": "Is there a coding club?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    42
+   ]
+  ],
+  "evidence": "Stamford Syntax Club",
+  "facts": [
+   [
+    "syntax"
+   ]
+  ],
+  "id": "q16"
+ },
+ {
+  "split": "dev",
+  "question": "How many credits is the IT degree in total?",
+  "answerable": true,
+  "relevant": [
+   [
+    "information_technology.pdf",
+    2
+   ]
+  ],
+  "evidence": "160 Credits",
+  "facts": [
+   [
+    "160"
+   ]
+  ],
+  "id": "q17"
+ },
+ {
+  "split": "dev",
+  "question": "What is the fine for smoking outside the smoking area the first time?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    12
+   ]
+  ],
+  "evidence": "1st offense: 500 THB",
+  "facts": [
+   [
+    "500"
+   ]
+  ],
+  "id": "q18"
+ },
+ {
+  "split": "test",
+  "question": "What TOEFL iBT score is accepted for admission?",
+  "answerable": true,
+  "relevant": [
+   [
+    "admissions.pdf",
+    2
+   ]
+  ],
+  "evidence": "TOEFL (IBT) 52",
+  "facts": [
+   [
+    "52"
+   ]
+  ],
+  "id": "q19"
+ },
+ {
+  "split": "test",
+  "question": "When are the final exams for term 2/2026?",
+  "answerable": true,
+  "relevant": [
+   [
+    "academic_calendar.pdf",
+    1
+   ],
+   [
+    "academic_calendar.pdf",
+    3
+   ]
+  ],
+  "evidence": "Finals: Monday February 15",
+  "facts": [
+   [
+    "february 15",
+    "15 february",
+    "feb 15"
+   ],
+   [
+    "february 19",
+    "19 february",
+    "feb 19",
+    "19, 2027"
+   ]
+  ],
+  "id": "q20"
+ },
+ {
+  "split": "test",
+  "question": "What is the last day to withdraw from a course online in term 2/2026?",
+  "answerable": true,
+  "relevant": [
+   [
+    "academic_calendar.pdf",
+    3
+   ]
+  ],
+  "evidence": "Withdrawal",
+  "facts": [
+   [
+    "january 15",
+    "15 january",
+    "jan 15"
+   ]
+  ],
+  "id": "q21"
+ },
+ {
+  "split": "test",
+  "question": "Do I get my money back if I withdraw from a course?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    25
+   ],
+   [
+    "academic_calendar.pdf",
+    3
+   ],
+   [
+    "academic_calendar.pdf",
+    2
+   ]
+  ],
+  "evidence": "will be refunded",
+  "facts": [
+   [
+    "no refund",
+    "not be refunded",
+    "none",
+    "not refunded",
+    "no,",
+    "not get",
+    "won't",
+    "will not"
+   ]
+  ],
+  "id": "q22"
+ },
+ {
+  "split": "test",
+  "question": "What GPA do I need to graduate?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    34
+   ],
+   [
+    "student_handbook_2024.pdf",
+    33
+   ]
+  ],
+  "evidence": "cumulative GPA of at least 2.0",
+  "facts": [
+   [
+    "2.0"
+   ]
+  ],
+  "id": "q23"
+ },
+ {
+  "split": "test",
+  "question": "What cumulative GPA is needed for High Distinction?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    35
+   ]
+  ],
+  "evidence": "not less than 3.5",
+  "facts": [
+   [
+    "3.5"
+   ]
+  ],
+  "id": "q24"
+ },
+ {
+  "split": "test",
+  "question": "Where can I see a counsellor about stress?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    39
+   ],
+   [
+    "student_handbook_2024.pdf",
+    8
+   ],
+   [
+    "student_handbook_2024.pdf",
+    9
+   ]
+  ],
+  "evidence": "student counsellor",
+  "facts": [
+   [
+    "counsellor",
+    "counselor",
+    "counselling"
+   ]
+  ],
+  "id": "q25"
+ },
+ {
+  "split": "test",
+  "question": "What is the campus speed limit?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    12
+   ]
+  ],
+  "evidence": "20 km/h",
+  "facts": [
+   [
+    "20"
+   ]
+  ],
+  "id": "q26"
+ },
+ {
+  "split": "test",
+  "question": "How long does it take to get a parking sticker?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    12
+   ]
+  ],
+  "evidence": "three days",
+  "facts": [
+   [
+    "three",
+    "3"
+   ]
+  ],
+  "id": "q27"
+ },
+ {
+  "split": "test",
+  "question": "Which GED score is required?",
+  "answerable": true,
+  "relevant": [
+   [
+    "admissions.pdf",
+    1
+   ]
+  ],
+  "evidence": "minimum total score of 580",
+  "facts": [
+   [
+    "580"
+   ]
+  ],
+  "id": "q28"
+ },
+ {
+  "split": "test",
+  "question": "What percentage is needed for a B+?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    30
+   ]
+  ],
+  "evidence": "80% - 84%",
+  "facts": [
+   [
+    "80"
+   ]
+  ],
+  "id": "q29"
+ },
+ {
+  "split": "test",
+  "question": "How long does a refund take to reach my bank account?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    24
+   ]
+  ],
+  "evidence": "take up to 2",
+  "facts": [
+   [
+    "2 months",
+    "two months"
+   ]
+  ],
+  "id": "q30"
+ },
+ {
+  "split": "test",
+  "question": "What should I do if I think my grade is wrong?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    31
+   ]
+  ],
+  "evidence": "Grade Recheck Form",
+  "facts": [
+   [
+    "recheck",
+    "re-check",
+    "appeal"
+   ]
+  ],
+  "id": "q31"
+ },
+ {
+  "split": "test",
+  "question": "What are the opening hours of the Rama 9 campus?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    18
+   ]
+  ],
+  "evidence": "8:30 am to 5:30 pm",
+  "facts": [
+   [
+    "8:30"
+   ],
+   [
+    "5:30",
+    "17:30"
+   ]
+  ],
+  "id": "q32"
+ },
+ {
+  "split": "test",
+  "question": "What tools does the Innovation and Technology lab have?",
+  "answerable": true,
+  "relevant": [
+   [
+    "information_technology.pdf",
+    1
+   ]
+  ],
+  "evidence": "drones, robots, virtual reality",
+  "facts": [
+   [
+    "drone",
+    "robot",
+    "virtual reality",
+    "arduino"
+   ]
+  ],
+  "id": "q33"
+ },
+ {
+  "split": "test",
+  "question": "When was the university founded?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    6
+   ]
+  ],
+  "evidence": "founded in 1995",
+  "facts": [
+   [
+    "1995"
+   ]
+  ],
+  "id": "q34"
+ },
+ {
+  "split": "test",
+  "question": "How do I pay for the van from MT Ramkhamhaeng and how much is it?",
+  "answerable": true,
+  "relevant": [
+   [
+    "campus_life.pdf",
+    2
+   ]
+  ],
+  "evidence": "THB 30 per passenger",
+  "facts": [
+   [
+    "30"
+   ],
+   [
+    "driver"
+   ]
+  ],
+  "id": "q35"
+ },
+ {
+  "split": "test",
+  "question": "Who is the advisor for the Information Technology program?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    21
+   ]
+  ],
+  "evidence": "Dr. Surekha Lanka",
+  "facts": [
+   [
+    "surekha",
+    "lanka"
+   ]
+  ],
+  "id": "q36"
+ },
+ {
+  "split": "holdout",
+  "question": "What letter grade do I get for 72%?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    30
+   ]
+  ],
+  "evidence": "70% - 74%",
+  "facts": [
+   [
+    "c+"
+   ]
+  ],
+  "id": "q37"
+ },
+ {
+  "split": "holdout",
+  "question": "Who is the advisor for the Marketing program?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    21
+   ]
+  ],
+  "evidence": "Ponglertnapakorn",
+  "facts": [
+   [
+    "ponglert"
+   ]
+  ],
+  "id": "q38"
+ },
+ {
+  "split": "holdout",
+  "question": "Who advises Public Administration students?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    22
+   ]
+  ],
+  "evidence": "Dr. Woropong Sangpud",
+  "facts": [
+   [
+    "woropong",
+    "sangpud"
+   ]
+  ],
+  "id": "q39"
+ },
+ {
+  "split": "holdout",
+  "question": "Which university offers a dual award with the Information Technology program?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    36
+   ]
+  ],
+  "evidence": "Middlesex University, London, UK",
+  "facts": [
+   [
+    "middlesex"
+   ]
+  ],
+  "id": "q40"
+ },
+ {
+  "split": "holdout",
+  "question": "What does CT stand for in credit transfers?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    37
+   ]
+  ],
+  "evidence": "Credits from Training",
+  "facts": [
+   [
+    "training"
+   ]
+  ],
+  "id": "q41"
+ },
+ {
+  "split": "holdout",
+  "question": "What is the phone extension for the registrar in Hua Hin?",
+  "answerable": true,
+  "relevant": [
+   [
+    "contact_information.pdf",
+    3
+   ]
+  ],
+  "evidence": "3008(HuaHin)",
+  "facts": [
+   [
+    "3008"
+   ]
+  ],
+  "id": "q42"
+ },
+ {
+  "split": "holdout",
+  "question": "When will the grades for term 2/2026 be announced?",
+  "answerable": true,
+  "relevant": [
+   [
+    "academic_calendar.pdf",
+    4
+   ]
+  ],
+  "evidence": "Announcement",
+  "facts": [
+   [
+    "march 1",
+    "1 march"
+   ]
+  ],
+  "id": "q43"
+ },
+ {
+  "split": "holdout",
+  "question": "Which months can I start the IT program?",
+  "answerable": true,
+  "relevant": [
+   [
+    "information_technology.pdf",
+    1
+   ]
+  ],
+  "evidence": "Intakes: March, July, November",
+  "facts": [
+   [
+    "march"
+   ],
+   [
+    "july"
+   ],
+   [
+    "november"
+   ]
+  ],
+  "id": "q44"
+ },
+ {
+  "split": "holdout",
+  "question": "Can I transfer a course where I got a D?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    37
+   ]
+  ],
+  "evidence": "must be C or higher",
+  "facts": [
+   [
+    "c or higher",
+    "no"
+   ]
+  ],
+  "id": "q45"
+ },
+ {
+  "split": "holdout",
+  "question": "What should I wear to an exam?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    28
+   ]
+  ],
+  "evidence": "business casual attire or their student uniform",
+  "facts": [
+   [
+    "business casual"
+   ],
+   [
+    "uniform"
+   ]
+  ],
+  "id": "q46"
+ },
+ {
+  "split": "holdout",
+  "question": "If my Thai visa is refused, how much is deducted from my refund?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    24
+   ]
+  ],
+  "evidence": "7,500 Baht",
+  "facts": [
+   [
+    "7,500"
+   ]
+  ],
+  "id": "q47"
+ },
+ {
+  "split": "holdout",
+  "question": "Am I still insured after I graduate?",
+  "answerable": true,
+  "relevant": [
+   [
+    "student_handbook_2024.pdf",
+    18
+   ]
+  ],
+  "evidence": "graduated will not be covered",
+  "facts": [
+   [
+    "not be covered",
+    "no,",
+    "no longer",
+    "not covered",
+    "cease",
+    "not insured"
+   ]
+  ],
+  "id": "q48"
+ },
+ {
+  "split": "dev",
+  "question": "How much is the tuition fee per credit for the IT program?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q49"
+ },
+ {
+  "split": "dev",
+  "question": "What is the Wi-Fi password on campus?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q50"
+ },
+ {
+  "split": "dev",
+  "question": "What time does the library close on Fridays?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q51"
+ },
+ {
+  "split": "dev",
+  "question": "How much does a dormitory room cost per month?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q52"
+ },
+ {
+  "split": "dev",
+  "question": "Who won the football club tournament last year?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q53"
+ },
+ {
+  "split": "dev",
+  "question": "What is the capital of France?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q54"
+ },
+ {
+  "split": "test",
+  "question": "How much money does the Academic Excellence scholarship pay?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q55"
+ },
+ {
+  "split": "test",
+  "question": "What is the deadline to apply for the Special Talent scholarship?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q56"
+ },
+ {
+  "split": "test",
+  "question": "What is the salary of a lecturer at the university?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q57"
+ },
+ {
+  "split": "test",
+  "question": "Does the university offer a degree in medicine?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q58"
+ },
+ {
+  "split": "test",
+  "question": "What food is served in the canteen today?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q59"
+ },
+ {
+  "split": "test",
+  "question": "How do I bake chocolate chip cookies?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q60"
+ },
+ {
+  "split": "holdout",
+  "question": "How much is the late payment fee?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q61"
+ },
+ {
+  "split": "holdout",
+  "question": "How many books can I borrow from the library at once?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q62"
+ },
+ {
+  "split": "holdout",
+  "question": "What is the name of the student council president?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q63"
+ },
+ {
+  "split": "holdout",
+  "question": "Is there a swimming pool on campus?",
+  "answerable": false,
+  "relevant": [],
+  "evidence": null,
+  "facts": [],
+  "id": "q64"
+ }
+]
